@@ -28,6 +28,7 @@ My research focuses on trustworthy machine learning, emphasizing robustness, pri
 
 
 # 🔥 News
+- *2025.12*: &nbsp; 🎉 Four papers were accepted by [AAAI 207](https://aaai.org/conference/aaai/aaai-27/).
 - *2026.11*: &nbsp; 🎉 One paper was accepted by [KDD 2027](https://kdd2027.kdd.org/).
 - *2026.10*: &nbsp; 🎉 Three students received the National Scholarship. Congrats to Naen, Shuo, and Hengyu!
 - *2026.09*: &nbsp; 🎉 Two papers were accepted by [NeurIPS 2026](https://nips.cc/).
@@ -118,6 +119,10 @@ Jinfeng Li, Shouling Ji, **Tianyu Du**, Bo Li, and Ting Wang
 
 Authors with an <u>underline</u> are my supervised students, and * indicates the <span style="color:red">corresponding author</span>.
 
+- ``AAAI 2027`` [Seeing through the Mask: Diagnosing and Defending against Image-Induced Jailbreaks in Vision-Language Models](), <u>Yiting Chen</u>, <u>Naen Xu</u>, Chunyi Zhou, **Tianyu Du***, Yangyang Wu, Binbin Zhao, Boyu Xu, Jinbao Li, Shouling Ji, **AAAI 2027**. [CCF A]
+- ``AAAI 2027`` [MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](), <u>Naen Xu</u>, Wanqing Cui, Yibo Hu, Shixin Hong, <u>Hengyu An</u>, Meiguang Jin, Junfeng Ma, Chunyi Zhou, Yuyuan Li, **Tianyu Du***, **AAAI 2027**. [CCF A]
+- ``AAAI 2027`` [Safety in Numbers? The Illusion of Collaborative Security in Multi-Agent Systems](), <u>Qingyuan Wang</u>, <u>Hengyu An</u>, <u>Naen Xu</u>, Chunyi Zhou, Ping He, Liu Yan, Yijing Zheng, Jiafei Wu, Zhe Liu, **Tianyu Du***, **AAAI 2027**. [CCF A]
+- ``AAAI 2027`` [FUSE: From Discrete to Continuous Attribute Unlearning in Recommender Systems](), Yuyuan Li, Kaixiang Li, Xiaohua Feng, Junjie Fang, Jiaming Zhang, Bowen Li, **Tianyu Du**, Qiang Zhao, **AAAI 2027**. [CCF A]
 - ``KDD 2027`` [AgentDET: Benchmarking Agent Security and Defenses against Indirect Prompt Injection on Delayed-Data Tasks](), <u>Yuqi Chen</u>, Hao Liu, <u>Hengyu An</u>, Chunyi Zhou, Xijun Luo, Nan Yi, Kai Guo, **Tianyu Du***, **KDD 2027**. [CCF A]
 - ``NeurIPS 2026`` [StateTree: Enhancing Long-term Dialogue Reasoning via Reinforcement Learning](), <u>Naen Xu</u>, Wanqing Cui, Yibo Hu, Shixin Hong, <u>Hengyu An</u>, Meiguang Jin, Junfeng Ma, **Tianyu Du***, **NeurIPS 2026**. [CCF A]
 - ``NeurIPS 2026`` [Revisiting Gradient Ascent: Machine Unlearning from a Geometric Perspective for Source-Free Scenarios](), Yufeng Cao, <u>Naen Xu</u>, Xuyang Teng, **Tianyu Du**, Qiang Zhao, **NeurIPS 2026**. [CCF A]
