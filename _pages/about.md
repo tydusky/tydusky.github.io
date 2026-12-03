@@ -28,7 +28,7 @@ My research focuses on trustworthy machine learning, emphasizing robustness, pri
 
 
 # 🔥 News
-- *2025.12*: &nbsp; 🎉 Four papers were accepted by [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/).
+- *2026.12*: &nbsp; 🎉 Four papers were accepted by [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/).
 - *2026.11*: &nbsp; 🎉 One paper was accepted by [KDD 2027](https://kdd2027.kdd.org/).
 - *2026.10*: &nbsp; 🎉 Three students received the National Scholarship. Congrats to Naen, Shuo, and Hengyu!
 - *2026.09*: &nbsp; 🎉 Two papers were accepted by [NeurIPS 2026](https://nips.cc/).
