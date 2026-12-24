@@ -28,6 +28,7 @@ My research focuses on trustworthy machine learning, emphasizing robustness, pri
 
 
 # 🔥 News
+- *2026.12*: &nbsp; 🎉 One paper was accepted by [USENIX Security 2027](https://www.usenix.org/conference/usenixsecurity27).
 - *2026.12*: &nbsp; 🎉 One paper was accepted by [ICSE 2027](https://conf.researchr.org/home/icse-2027).
 - *2026.12*: &nbsp; 🎉 Four papers were accepted by [AAAI 2027](https://aaai.org/conference/aaai/aaai-27/).
 - *2026.11*: &nbsp; 🎉 One paper was accepted by [KDD 2027](https://kdd2027.kdd.org/).
@@ -120,6 +121,7 @@ Jinfeng Li, Shouling Ji, **Tianyu Du**, Bo Li, and Ting Wang
 
 Authors with an <u>underline</u> are my supervised students, and * indicates the <span style="color:red">corresponding author</span>.
 
+- ``USENIX Security 2027`` [PromptTrace: Black-Box System Prompt Provenance Verification with Forensic Attribution](), Jiahao Chen, Ziyang Lv, Yong Yang, Oubo Ma, Yuan Su, Chunyi Zhou, Yuwen Pu, **Tianyu Du**, **USENIX Security 2027**. [CCF A]
 - ``ICSE 2027`` [WinCLI-Bench: Benchmarking and Mitigating Platform Bias in LLM-Based CLI Agents on Windows](), <u>Rui Yin</u>, Shujian Jiao, <u>Naen Xu</u>, Chunyi Zhou, Qinying Wang, Binbin Zhao, **Tianyu Du***, **ICSE 2027**. [CCF A]
 - ``AAAI 2027`` [Seeing through the Mask: Diagnosing and Defending against Image-Induced Jailbreaks in Vision-Language Models](), <u>Yiting Chen</u>, <u>Naen Xu</u>, Chunyi Zhou, **Tianyu Du***, Yangyang Wu, Binbin Zhao, Boyu Xu, Jinbao Li, Shouling Ji, **AAAI 2027**. [CCF A]
 - ``AAAI 2027`` [MemForage: Learning to Forage in Structured Memory via Reinforcement Learning](), <u>Naen Xu</u>, Wanqing Cui, Yibo Hu, Shixin Hong, <u>Hengyu An</u>, Meiguang Jin, Junfeng Ma, Chunyi Zhou, Yuyuan Li, **Tianyu Du***, **AAAI 2027**. [CCF A]
